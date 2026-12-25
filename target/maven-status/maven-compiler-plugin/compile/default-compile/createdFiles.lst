@@ -1,0 +1,6 @@
+org/minsait/dto/ProdutoRequestDTO.class
+org/minsait/controller/ProdutoController.class
+org/minsait/entity/Produto.class
+org/minsait/service/ProdutoService.class
+org/minsait/repository/ProdutoRepository.class
+org/minsait/dto/ProdutoResponseDTO.class

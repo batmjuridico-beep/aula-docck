@@ -1,0 +1,6 @@
+/workspaces/aula-docck/src/main/java/org/minsait/controller/ProdutoController.java
+/workspaces/aula-docck/src/main/java/org/minsait/dto/ProdutoRequestDTO.java
+/workspaces/aula-docck/src/main/java/org/minsait/dto/ProdutoResponseDTO.java
+/workspaces/aula-docck/src/main/java/org/minsait/entity/Produto.java
+/workspaces/aula-docck/src/main/java/org/minsait/repository/ProdutoRepository.java
+/workspaces/aula-docck/src/main/java/org/minsait/service/ProdutoService.java
